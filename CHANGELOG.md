@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/aicore8/ai-appearance/compare/v0.3.2...v0.3.3) (2026-12-22)
+
+
+### Performance
+
+* **ui:** ship the variable Inter and Unbounded fonts, 11 font files instead of 64 ([0727ce9](https://github.com/aicore8/ai-appearance/commit/0727ce9a5500ac2ec8894f909c6475a4f2ba5958))
+
 ## [0.3.2](https://github.com/aicore8/ai-appearance/compare/v0.3.1...v0.3.2) (2026-11-18)
 
 
